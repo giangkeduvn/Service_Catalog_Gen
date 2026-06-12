@@ -7,7 +7,7 @@ export interface ServiceConfig {
 export function createConfig(overrides: Partial<ServiceConfig> = {}): ServiceConfig {
   return {
     name: overrides.name ?? 'Service_Catalog_Gen',
-    maxRetries: overrides.maxRetries ?? 2,
-    revision: overrides.revision ?? 24,
+    maxRetries: overrides.maxRetries ?? 3,
+    revision: overrides.revision ?? 25,
   };
 }
